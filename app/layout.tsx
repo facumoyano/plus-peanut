@@ -19,18 +19,66 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "Plus Peanut Argentina | Premium Argentine Peanuts",
+  metadataBase: new URL("https://www.pluspeanut.com"),
+  title: {
+    default: "Plus Peanut Argentina | Premium Argentine Peanuts",
+    template: "%s | Plus Peanut Argentina",
+  },
   description:
     "Productores y exportadores de maní premium desde Córdoba, Argentina. Trazabilidad completa, calidad certificada y acompañamiento integral.",
-  keywords: ["peanuts", "argentine peanuts", "maní", "exportador", "Córdoba", "Argentina", "premium peanuts"],
+  keywords: [
+    "peanuts",
+    "argentine peanuts",
+    "maní",
+    "exportador",
+    "Córdoba",
+    "Argentina",
+    "premium peanuts",
+    "industrial peanuts",
+    "b2b",
+  ],
   authors: [{ name: "Plus Peanut Argentina" }],
+  creator: "Plus Peanut Argentina",
+  publisher: "Plus Peanut Argentina",
+  generator: "v0.app",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Plus Peanut Argentina | Premium Argentine Peanuts",
-    description: "Productores y exportadores de maní premium desde Córdoba, Argentina.",
+    description:
+      "Productores y exportadores de maní premium desde Córdoba, Argentina. Soluciones B2B con trazabilidad completa y certificaciones internacionales.",
+    url: "https://www.pluspeanut.com",
+    siteName: "Plus Peanut Argentina",
+    images: [
+      {
+        url: "/plus-peanut-logo.png",
+        alt: "Logo de Plus Peanut Argentina",
+      },
+    ],
     type: "website",
     locale: "es_AR",
   },
-    generator: 'v0.app'
+  twitter: {
+    card: "summary_large_image",
+    title: "Plus Peanut Argentina | Premium Argentine Peanuts",
+    description:
+      "Exportamos maní premium desde Córdoba con calidad certificada y acompañamiento integral para clientes B2B.",
+    images: [
+      {
+        url: "/plus-peanut-logo.png",
+        alt: "Logo de Plus Peanut Argentina",
+      },
+    ],
+  },
+  icons: {
+    icon: [
+      { url: "/icon.svg" },
+      { url: "/icon-light-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icon-dark-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: "/apple-icon.png",
+  },
 }
 
 export const viewport: Viewport = {
