@@ -18,8 +18,11 @@ const poppins = Poppins({
   display: "swap",
 })
 
+const siteUrl = "https://plus-peanut.vercel.app"
+const previewImage = `${siteUrl}/plus-peanut-logo.png`
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.pluspeanut.com"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Plus Peanut Argentina | Premium Argentine Peanuts",
     template: "%s | Plus Peanut Argentina",
@@ -48,12 +51,15 @@ export const metadata: Metadata = {
     title: "Plus Peanut Argentina | Premium Argentine Peanuts",
     description:
       "Productores y exportadores de maní premium desde Córdoba, Argentina. Soluciones B2B con trazabilidad completa y certificaciones internacionales.",
-    url: "https://www.pluspeanut.com",
+    url: siteUrl,
     siteName: "Plus Peanut Argentina",
     images: [
       {
-        url: "/plus-peanut-logo.png",
+        url: previewImage,
         alt: "Logo de Plus Peanut Argentina",
+        width: 1200,
+        height: 630,
+        type: "image/png",
       },
     ],
     type: "website",
@@ -66,7 +72,7 @@ export const metadata: Metadata = {
       "Exportamos maní premium desde Córdoba con calidad certificada y acompañamiento integral para clientes B2B.",
     images: [
       {
-        url: "/plus-peanut-logo.png",
+        url: previewImage,
         alt: "Logo de Plus Peanut Argentina",
       },
     ],
