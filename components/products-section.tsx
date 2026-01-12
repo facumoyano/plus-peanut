@@ -15,9 +15,9 @@ const products = [
   },
   {
     nameEN: "Plus Peanut Blanched",
-    nameES: "Maní Blanqueado",
+    nameES: "Maní Blancheado",
     descriptionEN: "Skinless blanched peanuts, perfect for confectionery and premium snacks.",
-    descriptionES: "Maní blanqueado sin piel, perfecto para confitería y snacks premium.",
+    descriptionES: "Maní blancheado sin piel, perfecto para confitería y snacks premium.",
     image: "/blanched-peanuts-white-skinless-clean.jpg",
   },
   {

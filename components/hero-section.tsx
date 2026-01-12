@@ -46,15 +46,7 @@ export function HeroSection() {
               size="lg"
               className="w-full bg-[#F2C66D] text-[#1F4D2B] hover:bg-[#F2C66D]/90 font-semibold sm:w-auto"
             >
-              <a href="#contacto">{t("Solicitar Cotización", "Request Quote")}</a>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="w-full border-white/30 bg-transparent text-white hover:bg-white/10 sm:w-auto"
-            >
-              <a href="#nosotros">{t("Conocer Más", "Learn More")}</a>
+              <a href="#contacto">{t("Contáctanos", "Contact Us")}</a>
             </Button>
           </div>
 

@@ -16,7 +16,7 @@ export function Footer() {
 
   const productLinks = [
     { labelES: "Maní Crudo", labelEN: "Raw Peanuts", href: "#productos" },
-    { labelES: "Maní Blanqueado", labelEN: "Blanched", href: "#productos" },
+    { labelES: "Maní Blancheado", labelEN: "Blanched", href: "#productos" },
     { labelES: "Maní Tostado", labelEN: "Roasted", href: "#productos" },
     { labelES: "Manteca de Maní", labelEN: "Peanut Butter", href: "#productos" },
   ]
