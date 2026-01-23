@@ -11,14 +11,14 @@ const products = [
     nameES: "Maní Crudo",
     descriptionEN: "First-quality raw peanuts, unprocessed, ideal for industrial processing.",
     descriptionES: "Maní crudo de primera calidad, sin procesar, ideal para procesamientos industriales.",
-    image: "/mani-crudo.webp",
+    image: "/mani-crudo.jpg",
   },
   {
     nameEN: "Plus Peanut Blanched",
     nameES: "Maní Blancheado",
     descriptionEN: "Skinless blanched peanuts.",
     descriptionES: "Maní blancheado sin piel.",
-    image: "/mani-blanched.webp",
+    image: "/mani-blanched.jpg",
   },
   {
     nameEN: "Plus Peanut Roasted",
