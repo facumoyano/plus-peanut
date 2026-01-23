@@ -79,8 +79,8 @@ export function Footer() {
             <h4 className="mb-4 font-heading font-semibold">{t("Contacto", "Contact")}</h4>
             <ul className="space-y-2 text-sm text-white/70">
               <li>
-                <a href="mailto:juan@pluspeanut.com" className="hover:text-white transition-colors">
-                  juan@pluspeanut.com
+                <a href="mailto:comex@pluspeanut.com" className="hover:text-white transition-colors">
+                  comex@pluspeanut.com
                 </a>
               </li>
               <li>

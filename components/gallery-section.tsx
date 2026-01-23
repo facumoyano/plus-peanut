@@ -25,13 +25,6 @@ const galleryItems: MediaItem[] = [
     },
     {
         type: "video",
-        src: "/videos/wsp1.mp4",
-        thumbnail: "/videos/wsp1.mp4",
-        titleES: "Cosecha Mecanizada",
-        titleEN: "Mechanized Harvest",
-    },
-    {
-        type: "video",
         src: "/videos/wsp2.mp4",
         thumbnail: "/videos/wsp2.mp4",
         titleES: "Cosecha Mecanizada",
@@ -41,20 +34,6 @@ const galleryItems: MediaItem[] = [
         type: "video",
         src: "/videos/wsp3.mp4",
         thumbnail: "/videos/wsp3.mp4",
-        titleES: "Cosecha Mecanizada",
-        titleEN: "Mechanized Harvest",
-    },
-    {
-        type: "video",
-        src: "/videos/wsp4.mp4",
-        thumbnail: "/videos/wsp4.mp4",
-        titleES: "Cosecha Mecanizada",
-        titleEN: "Mechanized Harvest",
-    },
-    {
-        type: "video",
-        src: "/videos/wsp5.mp4",
-        thumbnail: "/videos/wsp5.mp4",
         titleES: "Cosecha Mecanizada",
         titleEN: "Mechanized Harvest",
     },
@@ -106,7 +85,7 @@ export function GallerySection() {
                         {t("Galería", "Gallery")}
                     </span>
                     <h2 className="font-heading text-3xl font-bold text-[#1F4D2B] sm:text-4xl lg:text-5xl mb-4">
-                        {t("Nuestra Historia en Imágenes", "Our Story in Images")}
+                        {t("Galería", "Gallery")}
                     </h2>
                     <p className="mx-auto max-w-2xl text-[#5a7d65] text-lg">
                         {t(

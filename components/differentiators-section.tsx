@@ -53,7 +53,7 @@ export function DifferentiatorsSection() {
           <div className="order-2 lg:order-1">
             <div className="relative aspect-square overflow-hidden rounded-xl shadow-xl">
               <Image
-                src="/cargo-ship-container-port-international-shipping-l.jpg"
+                src="/cargo-logo.png"
                 alt="Plus Peanut global export operations"
                 fill
                 className="object-cover"

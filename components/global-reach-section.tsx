@@ -21,7 +21,7 @@ const certifications = [
   },
   {
     icon: FileCheck,
-    name: "BRC",
+    name: "BRCGS",
     description: "British Retail Consortium",
   },
 ]
@@ -37,7 +37,7 @@ const targetMarkets = [
   { nameEN: "Europe", nameES: "Europa", flag: "🇪🇺" },
   { nameEN: "Asia Pacific", nameES: "Asia Pacífico", flag: "🌏" },
   { nameEN: "Middle East", nameES: "Medio Oriente", flag: "🌍" },
-  { nameEN: "Americas", nameES: "Américas", flag: "🌎" },
+  { nameEN: "África", nameES: "Africa", flag: "🌎" },
 ]
 
 export function GlobalReachSection() {

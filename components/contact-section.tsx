@@ -153,13 +153,13 @@ export function ContactSection() {
                 </a>
 
                 <a
-                  href="mailto:juan@pluspeanut.com"
+                  href="mailto:comex@pluspeanut.com"
                   className="flex items-center gap-3 text-[#5a7d65] transition-colors hover:text-[#1F4D2B]"
                 >
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1F4D2B]/10">
                     <Mail className="h-5 w-5 text-[#1F4D2B]" />
                   </div>
-                  <span>juan@pluspeanut.com</span>
+                  <span>comex@pluspeanut.com</span>
                 </a>
 
                 <a

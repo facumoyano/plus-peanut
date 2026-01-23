@@ -28,17 +28,18 @@ export const metadata: Metadata = {
     template: "%s | Plus Peanut Argentina",
   },
   description:
-    "Productores y exportadores de maní premium desde Córdoba, Argentina. Trazabilidad completa, calidad certificada y acompañamiento integral.",
+    "Producers and exporters of premium peanuts from Cordoba, Argentina. Full traceability, certified quality, and end-to-end support.",
   keywords: [
     "peanuts",
     "argentine peanuts",
-    "maní",
-    "exportador",
-    "Córdoba",
+    "peanut exporter",
+    "Cordoba",
     "Argentina",
     "premium peanuts",
     "industrial peanuts",
     "b2b",
+    "traceability",
+    "certified quality",
   ],
   authors: [{ name: "Plus Peanut Argentina" }],
   creator: "Plus Peanut Argentina",
@@ -50,30 +51,30 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Plus Peanut Argentina | Premium Argentine Peanuts",
     description:
-      "Productores y exportadores de maní premium desde Córdoba, Argentina. Soluciones B2B con trazabilidad completa y certificaciones internacionales.",
+      "Producers and exporters of premium peanuts from Cordoba, Argentina. B2B solutions with full traceability and international certifications.",
     url: siteUrl,
     siteName: "Plus Peanut Argentina",
     images: [
       {
         url: previewImage,
-        alt: "Logo de Plus Peanut Argentina",
+        alt: "Plus Peanut Argentina logo",
         width: 1200,
         height: 630,
         type: "image/png",
       },
     ],
     type: "website",
-    locale: "es_AR",
+    locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
     title: "Plus Peanut Argentina | Premium Argentine Peanuts",
     description:
-      "Exportamos maní premium desde Córdoba con calidad certificada y acompañamiento integral para clientes B2B.",
+      "We export premium peanuts from Cordoba with certified quality and end-to-end support for B2B clients.",
     images: [
       {
         url: previewImage,
-        alt: "Logo de Plus Peanut Argentina",
+        alt: "Plus Peanut Argentina logo",
       },
     ],
   },
@@ -99,7 +100,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es" className={`${montserrat.variable} ${poppins.variable}`}>
+    <html lang="en" className={`${montserrat.variable} ${poppins.variable}`}>
       <body className="font-sans antialiased">
         <LanguageProvider>{children}</LanguageProvider>
         <Analytics />
