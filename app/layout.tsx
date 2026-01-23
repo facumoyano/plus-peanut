@@ -18,7 +18,7 @@ const poppins = Poppins({
   display: "swap",
 })
 
-const siteUrl = "https://plus-peanut.vercel.app"
+const siteUrl = "https://pluspeanut.com"
 const previewImage = `${siteUrl}/plus-peanut-logo.png`
 
 export const metadata: Metadata = {
