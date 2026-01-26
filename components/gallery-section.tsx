@@ -39,18 +39,11 @@ const galleryItems: MediaItem[] = [
     },
     {
         type: "video",
-        src: "/videos/wsp6.mp4",
-        thumbnail: "/videos/wsp6.mp4",
+        src: "/videos/wsp8.mp4",
+        thumbnail: "/videos/wsp8.mp4",
         titleES: "Cosecha Mecanizada",
         titleEN: "Mechanized Harvest",
-    },
-    {
-        type: "video",
-        src: "/videos/wsp7.mp4",
-        thumbnail: "/videos/wsp7.mp4",
-        titleES: "Cosecha Mecanizada",
-        titleEN: "Mechanized Harvest",
-    },
+    }
 ]
 
 export function GallerySection() {
